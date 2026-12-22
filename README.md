@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/github/1507126091.svg)](https://doi.org/10.5281/zenodo.25540656)
+10.5281/zenodo.25540657
 # Distinguishing Feeder Faults from Load Changes with Sparse Sensing
 
 **A CNN approach on time-frequency images of sparse current measurements**
