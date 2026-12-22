@@ -171,7 +171,7 @@ three-sensor waveforms, the spectrogram, the CNN prediction with probabilities, 
 details. You can also drop a spectrogram PNG from `data/images/` to classify it.
 
 <p align="center">
-  <img src="docs/screenshots/simulate.png" width="95%" alt="Web app: simulating and classifying a three-phase fault">
+  <img src="docs/screenshots/simulate.png" width="95%" alt="Web app classifying a simulated line-to-line fault with 99.7 % confidence">
 </p>
 
 ## Limitations
