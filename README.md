@@ -1,11 +1,10 @@
-10.5281/zenodo.25540657
 # Distinguishing Feeder Faults from Load Changes with Sparse Sensing
 
 **A CNN approach on time-frequency images of sparse current measurements**
 
 Pattern Recognition course project, Phase II · Arya Nevase & Suhas Lingampalli
 
-10.5281/zenodo.25540657
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25540657.svg)](https://doi.org/10.5281/zenodo.25540657)
 [![Kaggle notebook](https://img.shields.io/badge/Kaggle-notebook-20BEFF?logo=kaggle)](https://www.kaggle.com/code/lingampallisuhas/notebook76b0dea752)
 [![Kaggle dataset](https://img.shields.io/badge/Kaggle-dataset-20BEFF?logo=kaggle)](https://www.kaggle.com/datasets/lingampallisuhas/feeder-events-sparse-sensing-spectrograms)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
