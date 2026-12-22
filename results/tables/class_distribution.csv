@@ -1,0 +1,7 @@
+,images
+normal,1000
+load_increase,1000
+load_decrease,1000
+fault_slg,1000
+fault_ll,1000
+fault_3ph,1000

@@ -1,0 +1,24 @@
+# generated data (regenerate with src/ scripts or download from Kaggle)
+data/raw/
+data/images/
+*.zip
+
+# models: keep only the trained custom CNN used by the web app
+models/custom_cnn/
+models/efficientnet_b0_tl.keras
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# editors and OS
+.idea/
+.vscode/
+.DS_Store
